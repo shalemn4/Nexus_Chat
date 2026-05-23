@@ -1,0 +1,8 @@
+{
+  "name": "Nexus Chat",
+  "description": "A high-performance, real-time multiplayer chat and file sharing application featuring smooth Framer Motion transitions, Zustand state management, and an integrated Gemini AI assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
