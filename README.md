@@ -54,6 +54,3 @@ The included `.github/workflows/main.yml` automates:
 - **Rich Text Support**: Markdown rendering for technical discussions.
 - **AI Moderation**: Automatic content filtering using Gemini's vision/text analysis.
 - **Searchable History**: Elasticsearch integration for instant message retrieval.
-
----
-*Created by [Your Name] - Portfolio Ready Project.*
